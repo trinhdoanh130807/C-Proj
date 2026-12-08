@@ -91,3 +91,38 @@ int main(){
     cout << maxS;
 }
 */
+// #include <bits/stdc++.h>
+// using namespace std;
+// int sol(vector<int>  &a){
+//     stack<int> st;
+//     int res = -1;
+//     for(int i = 0; i < a.size(); i++){
+//         while(!st.empty() && a[st.top()] >= a[i]){
+//             int h = a[st.top()];
+//             st.pop();
+//             int l = st.empty() ? -1: st.top();
+//             res = max(res, h *(i - l - 1));
+//         }
+//         st.push(i);
+//     }
+//     return res;
+// }
+// int main () {
+//     ios_base::sync_with_stdio(false);
+//     cin.tie(NULL);
+//     int n, m;
+//     cin >> n >> m;
+//     int res = -1;
+//     vector<int> a(m + 1, 0);
+//     for(int i = 0; i < n; i ++){
+//         int tem;
+//         for(int j = 0; j < m; j ++){
+//             cin >> tem;
+//             if(tem == 0) a[j] = 0;
+//             else a[j] ++;
+//         }
+//         res = max(res, sol(a));
+//     }
+//     cout << res;
+//     return 0;
+// }
